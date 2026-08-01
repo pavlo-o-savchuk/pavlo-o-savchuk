@@ -1,5 +1,5 @@
 <h1 align="center">Pavlo Savchuk</h1>
-<h3 align="center">Senior Frontend Engineer</h3>
+<h3 align="center">Senior Software Engineer</h3>
 
 I am a Front-end Technical Lead with experience across diverse domains, including digital healthcare, SEO CMS, e-commerce, and CRM solutions. My expertise lies in web and native application development using React and React Native. I hold two Master's degrees, in Computer Science and in Organisation of Wholesale and Retail Trade, that provide me with a strong foundation in both technical and business aspects of software development.
 
