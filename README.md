@@ -1,5 +1,5 @@
 <h1 align="center">Pavlo Savchuk</h1>
-<h3 align="center">Full-Stack Engineer &middot; Technical Lead</h3>
+<h3 align="center">Lead Full-Stack Engineer &middot; Technical Lead</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pavlo-o-savchuk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
